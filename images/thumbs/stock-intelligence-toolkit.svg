@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Stock Intelligence Toolkit — dashboard illustration</title>
+  <desc id="desc">Illustrative dark-navy financial research dashboard with a stock trend chart, sentiment panel, and portfolio analysis modules. Not live market data.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071526"/>
+      <stop offset="0.55" stop-color="#0B2038"/>
+      <stop offset="1" stop-color="#122A42"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#24D2BC" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#24D2BC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#58BDFD"/>
+      <stop offset="1" stop-color="#2A6AD2"/>
+    </linearGradient>
+    <filter id="softglow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#background)"/>
+  <circle cx="1110" cy="0" r="250" fill="#194C71" opacity=".13"/>
+  <circle cx="40" cy="680" r="300" fill="#1A4A72" opacity=".13"/>
+  <rect x="38" y="36" width="1124" height="603" rx="24" fill="#071322" stroke="#284661" stroke-width="2"/>
+
+  <!-- Header -->
+  <circle cx="78" cy="82" r="12" fill="#25CFB4"/>
+  <path d="M70 83L76 77L81 82L88 72" fill="none" stroke="#042334" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="106" y="91" fill="#F2F8FF" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" letter-spacing=".5">STOCK INTELLIGENCE TOOLKIT</text>
+  <rect x="907" y="65" width="214" height="37" rx="18" fill="#12324A" stroke="#2B6076"/>
+  <circle cx="928" cy="83" r="5" fill="#26D6BB"/>
+  <text x="944" y="89" fill="#BDECE7" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600">RESEARCH DASHBOARD</text>
+  <path d="M64 120H1136" stroke="#26435F" stroke-width="2"/>
+
+  <!-- Main research chart -->
+  <rect x="64" y="147" width="713" height="323" rx="16" fill="#0C2034" stroke="#244762" stroke-width="1.5"/>
+  <text x="90" y="186" fill="#E4F3FF" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">Price History &amp; Regression</text>
+  <text x="90" y="212" fill="#86AFC6" font-family="Arial, Helvetica, sans-serif" font-size="15">Trend analysis and historical deviations</text>
+  <g stroke="#29435A" stroke-width="1" opacity=".72">
+    <path d="M95 255H748 M95 306H748 M95 357H748 M95 408H748"/>
+    <path d="M170 238V436 M277 238V436 M384 238V436 M491 238V436 M598 238V436 M705 238V436"/>
+  </g>
+  <path d="M97 399C125 397 153 373 177 377S233 349 266 344S313 367 345 338S401 307 434 315S491 275 522 300S574 321 608 276S664 304 691 268S727 253 748 248L748 439L97 439Z" fill="url(#area)"/>
+  <path d="M97 399C125 397 153 373 177 377S233 349 266 344S313 367 345 338S401 307 434 315S491 275 522 300S574 321 608 276S664 304 691 268S727 253 748 248" fill="none" stroke="#24D2BC" stroke-width="8" opacity=".18" filter="url(#softglow)"/>
+  <path d="M97 399C125 397 153 373 177 377S233 349 266 344S313 367 345 338S401 307 434 315S491 275 522 300S574 321 608 276S664 304 691 268S727 253 748 248" fill="none" stroke="#33D7C0" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M96 415L748 287" fill="none" stroke="#F4C35B" stroke-width="3" stroke-dasharray="12 10" opacity=".95"/>
+  <circle cx="691" cy="268" r="8" fill="#33D7C0" stroke="#0A2333" stroke-width="4"/>
+  <rect x="566" y="175" width="180" height="27" rx="12" fill="#102E42"/>
+  <circle cx="581" cy="189" r="5" fill="#33D7C0"/>
+  <text x="595" y="194" fill="#BDE8E6" font-size="13" font-family="Arial, Helvetica, sans-serif">PRICE VS. TREND</text>
+
+  <!-- Sentiment -->
+  <rect x="800" y="147" width="336" height="323" rx="16" fill="#0C2034" stroke="#244762" stroke-width="1.5"/>
+  <text x="824" y="186" fill="#E4F3FF" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">News Sentiment</text>
+  <text x="824" y="212" fill="#86AFC6" font-family="Arial, Helvetica, sans-serif" font-size="15">AI-classified headlines</text>
+  <text x="825" y="261" fill="#B9D9E9" font-family="Arial, Helvetica, sans-serif" font-size="15">Positive</text>
+  <rect x="824" y="275" width="280" height="17" rx="8" fill="#122C43"/>
+  <rect x="824" y="275" width="202" height="17" rx="8" fill="#2CD1A9"/>
+  <text x="825" y="334" fill="#B9D9E9" font-family="Arial, Helvetica, sans-serif" font-size="15">Neutral</text>
+  <rect x="824" y="348" width="280" height="17" rx="8" fill="#122C43"/>
+  <rect x="824" y="348" width="150" height="17" rx="8" fill="#67AEE5"/>
+  <text x="825" y="407" fill="#B9D9E9" font-family="Arial, Helvetica, sans-serif" font-size="15">Negative</text>
+  <rect x="824" y="421" width="280" height="17" rx="8" fill="#122C43"/>
+  <rect x="824" y="421" width="67" height="17" rx="8" fill="#E88F81"/>
+
+  <!-- Bottom cards -->
+  <rect x="64" y="488" width="341" height="126" rx="16" fill="#0D263A" stroke="#284B64"/>
+  <text x="88" y="524" fill="#C5E6F6" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Company Metrics</text>
+  <rect x="88" y="549" width="115" height="12" rx="6" fill="#396481"/>
+  <rect x="88" y="574" width="170" height="12" rx="6" fill="#244F70"/>
+  <rect x="275" y="546" width="21" height="44" rx="5" fill="url(#bar)"/>
+  <rect x="309" y="530" width="21" height="60" rx="5" fill="url(#bar)"/>
+  <rect x="343" y="551" width="21" height="39" rx="5" fill="url(#bar)"/>
+
+  <rect x="422" y="488" width="355" height="126" rx="16" fill="#0D263A" stroke="#284B64"/>
+  <text x="447" y="524" fill="#C5E6F6" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Portfolio X-Ray</text>
+  <circle cx="490" cy="572" r="27" fill="none" stroke="#2A5276" stroke-width="10"/>
+  <circle cx="490" cy="572" r="27" fill="none" stroke="#35CBB4" stroke-width="10" stroke-dasharray="105 65" transform="rotate(-90 490 572)"/>
+  <rect x="541" y="550" width="145" height="10" rx="5" fill="#396481"/>
+  <rect x="541" y="574" width="175" height="10" rx="5" fill="#244F70"/>
+
+  <rect x="800" y="488" width="336" height="126" rx="16" fill="#0D263A" stroke="#284B64"/>
+  <text x="824" y="524" fill="#C5E6F6" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Regression Scanner</text>
+  <path d="M824 564H1104" stroke="#29445C" stroke-width="2"/>
+  <circle cx="846" cy="563" r="6" fill="#39D6C2"/>
+  <circle cx="902" cy="562" r="6" fill="#55BAFF"/>
+  <circle cx="958" cy="566" r="6" fill="#F4C35B"/>
+  <path d="M841 584H1099" stroke="#23445C" stroke-width="8" stroke-linecap="round"/>
+  <path d="M841 584H1010" stroke="#37678D" stroke-width="8" stroke-linecap="round"/>
+</svg>
